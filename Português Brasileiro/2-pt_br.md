@@ -1,34 +1,34 @@
-# Installing the nightly version with CLI
+# Instalando a nova atualização diária com o CLI
 
-You will receive daily or weekly the latest commits directly from this repository (independently of your distribution). It is important to observe that the beta version may show some unstability, bugs and broken something. 
+Você receberá diariamente ou semanalmente os últimos commits diretamente deste repositório (independentemente da sua distribuição). É importante observar que a versão beta/instável pode ter alguma instabilidade, erros técnico e algo quebrado.
 
-**NOTE:** Use the same command to update the icon theme.
+**OBSERVAÇÃO:** Use o mesmo comando para atualizar o tema do ícone.
 
-### ROOT directory (recommended)
+## Pasta `root` (recomendado)
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta sh
 ```
 
-### HOME directory for GTK
+## Pasta pessoal para GTK
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.icons" sh
 ```
 
-### HOME directory for KDE
+## Pasta pessoal para KDE
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.local/share/icons" sh
 ```
 
-### \*BSD systems
+## Sistemas \*BSD
 
-``` TAG=beta
+```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="/usr/local/share/icons" sh
 ```
 
-### Uninstall
+## Desintalação
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env uninstall=true sh
