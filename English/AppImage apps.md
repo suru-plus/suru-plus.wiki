@@ -1,6 +1,6 @@
 ### AppImage-built apps
 
-With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`. 
+With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`.
 
 1. Remove `appimagelauncher` via terminal;
 2. Create `~/Applications/AppImages/`, move all AppImages to this folder. Make all AppImages executable and trusted:
@@ -42,9 +42,9 @@ And run `update-desktop-database`.
 
 **Tips**
 
-1. To know which `StartupWNClass` name, for example, 
+1. To know which `StartupWNClass` name, for example,
   * See in bold: <b><code>ColorPicker</b>.AppImage</code>;
   * If it does not work, you need to extract the AppImage to figure the `bin` shell name;
-  * If it does not work yet, check the title name in the panel when you open the AppImage app. 
-2. If you are foreigner and want comment and name in your native language, you can add, for example, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` and `X-GNOME-FullName[en_GB]`. If to Spanish, it would be `[es]`, and to Spanish from Mexico, `[es_MX]`. 
+  * If it does not work yet, check the title name in the panel when you open the AppImage app.
+2. If you are foreigner and want comment and name in your native language, you can add, for example, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` and `X-GNOME-FullName[en_GB]`. If to Spanish, it would be `[es]`, and to Spanish from Mexico, `[es_MX]`.
 3. The AppImage names should remain original, but if you want to rename, you are free, but for the `StartupWNClass` name, you need to put the original name of that AppImage as see in the item 1 above.
