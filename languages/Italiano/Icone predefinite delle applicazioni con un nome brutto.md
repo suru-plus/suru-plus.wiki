@@ -1,0 +1,3 @@
+Abbiamo già delle icone, ma è un nome sbagliato o brutto o perché l'icona è predefinita. Ad esempio, la vecchia versione dell'applicazione GitHub Desktop utilizzava `Icon=desktop.png` e altre app, come Insomnia, utilizzano `Icon=icon.png`, o peggio, `Icon=stupido/percorsa/icona.png`.
+
+Per trattare le icone predefinite dell'applicazione, raccomandiamo di installare il *plugin* [hardcode-fixer](https://github.com/Foggalong/hardcode-fixer). Suru++ supporta la maggior parte delle applicazioni in questa lista. Se [hardcode-fixer](https://github.com/Foggalong/hardcode-fixer) non supporta ancora la tua applicazione favorita, per favore, ci apri un [*issue*](https://github.com/Foggalong/hardcode-fixer/issues) o modifica il tuo file `.desktop` manualmente. 

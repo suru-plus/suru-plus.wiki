@@ -1,0 +1,1 @@
+Puoi vedere i colori disponibili sul [Suru++ Folders](https://github.com/suru-plus/suru-plus-folders). Per modificare il colore delle cartelle, devi installare il [Suru++ Folders](https://github.com/suru-plus/suru-plus-folders).

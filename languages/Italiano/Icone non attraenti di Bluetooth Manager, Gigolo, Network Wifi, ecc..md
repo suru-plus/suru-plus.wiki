@@ -1,0 +1,1 @@
+Perché i file di configurazione di *desktop* utilizzano le icone di 16px delle cartelle `actions`, `mimetypes`, `panel` e `places` e non le icone di `apps` e `categories`. Perciò, hai bisogno di modificare manualmente i **nomi generici di icona** sui file di configurazione di *desktop* per prendere le icone di `apps`. 
