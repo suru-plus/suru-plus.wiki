@@ -1,6 +1,4 @@
-# Instalando a versão estável com o CLI
-
-Use os scripts para instalar a versão mais recente diretamente deste repositório (independentemente da sua distribuição):
+Use os _scripts_ para instalar a versão mais recente diretamente deste repositório (independentemente da sua distribuição):
 
 **OBSERVAÇÃO:** Use o mesmo comando para atualizar o tema do ícone.
 

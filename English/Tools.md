@@ -1,5 +1,3 @@
-## Tools
-
 * `alternative-icon.sh` – allows you to change the alternaive icon;
 * `build_color_folders.sh` – generates new folders colours;
 * `build_gradient_folders.sh` – replaces the gradient of folders:

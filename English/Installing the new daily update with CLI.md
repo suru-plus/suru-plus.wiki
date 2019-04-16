@@ -1,5 +1,3 @@
-# Installing the new daily update with CLI
-
 You will receive daily or weekly the latest commits directly from this repository (independently of your distribution). It is important to observe that the beta version may show some unstability, bugs and broken something. 
 
 **NOTE:** Use the same command to update the icon theme.

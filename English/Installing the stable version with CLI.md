@@ -1,6 +1,4 @@
-## Installing the stable version with CLI
-
-Use the scripts to install the latest version directly from this repository (independently of your distribution):
+#Use the scripts to install the latest version directly from this repository (independently of your distribution):
 
 **NOTE:** Use the same command to update the icon theme.
 

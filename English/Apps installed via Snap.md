@@ -1,5 +1,3 @@
-### Snap-built apps
-
 Unfortunately the snap-built apps are not supported almost by any icons themes, because the icons paths of apps installed via Snap are hardcoded and their desktop files are not hosted in the folder `~/.local/share/applications` or `/usr/share/applications`.
 
 To solve it, please follow the instructions:

@@ -1,5 +1,3 @@
-## Report
-
 Report, but please provide well-detailed information. It is required to write in English or Italian.
 
 Before creating a new issue ensure that:
