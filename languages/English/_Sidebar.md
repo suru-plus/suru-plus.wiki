@@ -11,7 +11,7 @@
   - [AppImage apps](AppImage-apps)
   - [Hardcoded application icons with ugly name](Hardcoded-application-icons-with-ugly-name)
   - [Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.](Unattractive-icons-of-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
-  - [Unrecognised and ugly icons (Okular icon and other icons)](Unrecognised-and-ugly-icons-Okular-icon-and-other-icons))
+  - [Unrecognised and ugly icons (Okular icon and other icons)](Unrecognised-and-ugly-icons-(Okular-icon-and-other-icons))
   - [Hardcoded tray icons](Hardcoded-tray-icons)
 * [Report](Report)
 * [Tools](Tools)
