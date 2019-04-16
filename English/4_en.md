@@ -1,11 +1,7 @@
-<!-- MarkdownTOC -->
-
-- Changing the alternative icon
-	- Firefox
-	- Alternative icon
-	- File manager icon
-
-<!-- /MarkdownTOC -->
+- [Changing the alternative icon](#changing-the-alternative-icon)
+	- [Firefox](#firefox)
+	- [Alternative icon](#alternative-icon)
+	- [File manager icon](#file-manager-icon)
 
 ## Changing the alternative icon
 
