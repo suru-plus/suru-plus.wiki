@@ -1,7 +1,7 @@
 # Manual
 
 * Installation
-  - [Installing the stable version with CLI](Installing the stable version with CLI)
+  - [Installing the stable version with CLI](Installing-the-stable-version-with-CLI)
   - [Installing the new daily update with CLI]()
 * Tutorials
   - [Changing the alternative icon]()
