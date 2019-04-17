@@ -1,4 +1,4 @@
-Você receberá diariamente ou semanalmente os últimos _commits_ diretamente deste repositório (independentemente da sua distribuição). É importante observar que a versão beta/instável pode ter alguma instabilidade, erros técnico e algo quebrado.
+Você receberá diariamente ou semanalmente os últimos _commits_ diretamente deste repositório (independentemente da sua distribuição). É importante observar que a versão beta/instável pode ter alguma instabilidade, erros técnicos e algo quebrado.
 
 **OBSERVAÇÃO:** Use o mesmo comando para atualizar o tema do ícone.
 

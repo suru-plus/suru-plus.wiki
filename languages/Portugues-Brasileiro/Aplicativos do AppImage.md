@@ -1,5 +1,3 @@
-With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`.
-
 Com o AppImageLauncher instalado, você clica em um AppImage, ele é automaticamente integrado ao `~/Applications` e os arquivos do desktop são criados automaticamente em `~/local/share/applications`. Mas se você modificar um dos arquivos `.desktop` do aplicativo do AppImage para corrigir o caminho do ícone, o AppImageLauncher reverte automaticamente o arquivo `.desktop` para o original e mantém novamente o caminho do ícone rigidamente codificado. Também remove a opção `StartupWMClass`. Nós recomendamos que você remova `AppImageLauncher`.
 
 1. Remova o pacote `appimagelauncher` no terminal;
@@ -38,7 +36,7 @@ X-GNOME-FullName[en_GB] = Minimal Colour Picker
 X-DBUS-ServiceName = ColorPicker
 ```
 
-E execute o `update-desktop-database` no terminar para atualizar a lista de aplicativos.
+E execute o `update-desktop-database` no terminal para atualizar a lista de aplicativos.
 
 **Dicas**
 
