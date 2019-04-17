@@ -5,7 +5,7 @@
   - [Instalação da nova actualização diária com o CLI](Instalação-da-nova-actualização-diária-com-o-CLI)
 * Tutorais
   - [Modificar o ícone alternativo](Modificar-o-ícone-alternativo)
-  - [Modificar a cor das pastas](Modificar-a-cor-dos-directórios)
+  - [Modificar a cor dos directórios](Modificar-a-cor-dos-directórios)
 * _Bugs_ conhecidos
   - [Aplicações do Snap](Aplicações-do-Snap)
   - [Aplicações do AppImage](Aplicações-do-AppImage)
