@@ -1,3 +1,5 @@
+## Suru++ 25 Wiki
+
 * <img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/deutsch.png" alt="Deutsch" align="top" height="20px"> Klicke rechts auf deine Sprache.
 * <img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/english-uk.png" alt="English" align="top" height="20px"> Click your language at the right.
 * <img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/espa%C3%B1ol.png" alt="Español" align="top" height="20px"> Haga _clic_ en su idioma a la derecha.
