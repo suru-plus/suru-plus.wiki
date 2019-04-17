@@ -1,7 +1,7 @@
 # Manual
 
 <details>
-    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/english-uk.png" alt="English" align="top" height="20px"> English</summary>
+    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/english-uk.png" alt="English" align="middle" height="20px"> English</summary>
 
 * Installation
   - [Installing the stable version with CLI](Installing-the-stable-version-with-CLI)
@@ -25,7 +25,7 @@
 </details>
 
 <details>
-    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/italiano.png" alt="Italiano" align="top" height="20px"> Italiano</summary>
+    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/italiano.png" alt="Italiano" align="middle" height="20px"> Italiano</summary>
 
 * Installazione
   - [Installazione della versione stabile con il CLI](Installazione-della-versione-stabile-con-il-CLI)
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/portugu%C3%AAs-brasileiro.png" alt="Português brasileiro" align="top" height="20px"> Português brasileiro</summary>
+    <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/portugu%C3%AAs-brasileiro.png" alt="Português brasileiro" align="middle" height="20px"> Português brasileiro</summary>
 
 * Instalação
   - [Instalando a versão estável com o CLI](Instalando-a-versão-estável-com-o-CLI)
