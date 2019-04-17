@@ -74,7 +74,7 @@
 </details>
 
 <details>
-  <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/portugu%C3%AAs-brasileiro.png" alt="Português europeu" align="top" height="16px">Português europeu</summary>
+  <summary><img src="https://raw.githubusercontent.com/suru-plus/suru-plus/beta/images/flags/portugu%C3%AAs-europeu.png" alt="Português europeu" align="top" height="16px">Português europeu</summary>
 
   * Instalação
     - [Instalação da versão estável com o CLI](Instalação-da-versão-estável-com-o-CLI)
