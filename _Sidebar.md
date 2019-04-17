@@ -1,51 +1,74 @@
 # Manual
 
 <details>
-    <summary>English</summary>
+    <summary>:uk: English</summary>
 
-1. [Table of Contents](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
-2. Installing
-   1. [Installing with CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installing-with-CLI)
-   2. [For Lubuntu users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-Lubuntu-users)
-   3. [For non-Ubuntu and non-GNOME users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-non-Ubuntu-and-non-GNOME-users)
-   4. [Uninstall](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Uninstall)
-3. Changing icons and folders
-   1. [Changing the alternative icons and icons colour](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changing-the-alternative-icons-and-icons-colour)
-   2. [Changing the folders colour](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changing-the-folders-colour)
-4. Unknown bugs
-   1. [Snap-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Snap-built-apps)
-   2. [AppImage-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/AppImage-built-apps)
-   3. [Hardcoded application icons with ugly name](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hardcoded-application-icons-with-ugly-name)
-   4. [Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Unattractive-icons-of-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
-   5. [Unrecognised and ugly icons (Okular, etc.)](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Unrecognised-and-ugly-icons-(Okular,-etc.))
-   6. [Do you support non-GNOME distros?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Do-you-support-non-GNOME-distros%3F)
-5. [Report](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Report)
-6. [Contribution](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Contributing)
-7. [Authors and Contributors](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Authors-and-Contributors)
-8. [Changelog](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changelog)
+* Installation
+  - [Installing the stable version with CLI](Installing-the-stable-version-with-CLI)
+  - [Installing the new daily update with CLI](Installing-the-new-daily-update-with-CLI)
+* Tutorials
+  - [Changing the alternative icon](Changing-the-alternative-icon)
+  - [Changing the folder colour](Changing-the-folder-colour)
+* Known bugs
+  - [Apps installed via Snap](Apps-installed-via-Snap)
+  - [AppImage apps](AppImage-apps)
+  - [Hardcoded application icons with ugly name](Hardcoded-application-icons-with-ugly-name)
+  - [Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.](Unattractive-icons-of-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
+  - [Unrecognised and ugly icons (Okular icon and other icons)](Unrecognised-and-ugly-icons-(Okular-icon-and-other-icons))
+  - [Hardcoded tray icons](Hardcoded-tray-icons)
+* [Report](Report)
+* [Tools](Tools)
+* [Contributing](Contributing)
+* [Authors and Contributors](Authors-and-Contributors)
+* [Changelog](Changelog)
+* [Credits and Licences](Credits-and-Licences)
 </details>
 
 <details>
-    <summary>Italiano</summary>
+    <summary>:it: Italiano</summary>
 
-1. [Sommario](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
-2. Installazione
-   1. [Installazione con il CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installazione-con-il-CLI)
-   2. [Per gli utenti di Lubuntu](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-di-Lubuntu)
-   3. [Per gli utenti non-Ubuntu e non-GNOME](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-non-Ubuntu-e-non-GNOME)
-   4. [Disinstallazione](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Disinstallazione)
-3. Modifica di icone e cartelle
-    1. [Modifica delle icone alternative e del colore delle icone](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Modifica-delle-icone-alternative-e-del-colore-delle-icone)
-    2. [Modifica del colore delle cartelle](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Modifica-del-colore-delle-cartelle)
-4. Bug bene conosciuti e sconosciuti
-    1. [App create tramite Snap](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-Snap)
-    2. [App create tramite AppImage](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-AppImage)
-    3. [Icone predefinite delle applicazioni con un nome brutto](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-predefinite-delle-app-con-un-nome-brutto)
-    4. [Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-non-attraenti-di-Bluetooth-Manager,-Gigolo,-Network-Wifi,-ecc.)
-    5. [Icone non riconosciute e brutte (Okular, ecc.)](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-non-riconosciute-e-brutte-(Okular,-ecc.))
-    6. [Supporti distribuzioni non-GNOME?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Supporti-distribuzioni-non-GNOME%3F)
-5. [Rapporto](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Rapporto)
-6. [Contributo](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Contributo)
-7. [Autori e Collaboratori](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Autori-e-Collaboratori)
-8. [Registri delle Modifiche](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Registri-delle-modifiche)
+* Installazione
+  - [Installazione della versione stabile con il CLI](Installazione-della-versione-stabile-con-il-CLI)
+  - [Installazione del nuovo aggiornamento quotidiano con il CLI](Installazione-del-nuovo-aggiornamento-quotidiano-con-il-CLI)
+* Tutoriali
+  - [Modifica dell'icona alternativa](Modifica-dell'icona-alternativa)
+  - [Modifica del colore delle cartelle](Modifica-del-colore-delle-cartelle)
+* Bug conosciuti
+  - [App create tramite Snap](App-create-tramite-Snap)
+  - [App create tramite AppImage](App-create-tramite-AppImage)
+  - [Icone predefinite delle applicazioni con un nome brutto](Icone-predefinite-delle-applicazioni-con-un-nome-brutto)
+  - [Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.](Icone-non-attraenti-di-Bluetooth-Manager,-Gigolo,-Network-Wifi,-ecc.)
+  - [Icone non riconosciute e brutte (l'icona di Okular e altre icone)](Icone-non-riconosciute-e-brutte-(l'icona-di-Okular-e-altre-icone))
+  - [Icone predefinite di tray](Icone-predefinite-di-tray)
+- [Rapporto](Rapporto)
+- [Utensili](Utensili)
+- [Contributo](Contributo)
+- [Autori e Collaboratori](Autori-e-Collaboratori)
+- [Registri delle modifiche](Registri-delle-modifiche)
+- [Crediti e Licenze](Crediti-e-Licenze)
+</details>
+
+<details>
+    <summary>:brazil: Português brasileiro</summary>
+
+* Instalação
+  - [Instalando a versão estável com o CLI](Instalando-a-versão-estável-com-o-CLI)
+  - [Instalando a nova atualização diária com o CLI](Instalando-a-nova-atualização-diária-com-o-CLI)
+* Tutorais
+  - [Mudar o ícone alternativo](Mudar-o-ícone-alternativo)
+  - [Mudar a cor das pastas](Mudar-a-cor-das-pastas)
+* _Bugs_ conhecidos
+  - [Aplicativos do Snap](Aplicativos-do-Snap)
+  - [Aplicativos do AppImage](Aplicativos-do-AppImage)
+  - [Ícones de aplicativo rigidamente codificados com nome feio](Ícones-de-aplicativo-rigidamente-codificados-com-nome-feio)
+  - [Ícones pouco atraentes do Bluetooth Manager, Gigolo, Network Wifi, etc.](Ícones-pouco-atraentes-do-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
+  - [Ícones não reconhecidos e feios (ícone do Okular e outros ícones)](Ícones-não-reconhecidos-e-feios-(ícone-do-Okular-e-outros-ícones))
+  - [Ícones de tray rigidamente codificados](Ícones-de-tray-rigidamente-codificados)
+- [Reportar](Reportar)
+- [Ferramentas](Ferramentas)
+- [Contribuir](Contribuir)
+- [Autores e Contribuidores](Autores-e-Contribuidores)
+- [Registro das alterações](Registro-das-alterações)
+- [Créditos e Licenças](Créditos-e-Licenças)
+
 </details>
