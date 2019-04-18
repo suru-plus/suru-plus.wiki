@@ -21,8 +21,8 @@ Os ícones de `mimetypes` são baseados nos ícones de `mimetypes` do Numix cria
 - Diego Carbonell: <https://www.behance.net/diegocarbonell>
 
 ### Desenvolvedores principais (em ordem de aparição):
-- Andrea Bonanni (original author): <bonandry@gmail.com>
-- Suru++ Project (co-author and collaborator): <suru-plus@users.noreply.github.com>
+- Andrea Bonanni (autor original): <bonandry@gmail.com>
+- Suru++ Project (coautor e colaborador): <suru-plus@users.noreply.github.com>
 
 ### Colaboradores e Contribuidores:
 - Chris Escarra: [@ChrisP4](https://github.com/ChrisP4)

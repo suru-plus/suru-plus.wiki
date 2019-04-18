@@ -22,8 +22,8 @@ Icona del Star Wars (Poe Daemon) creata da:
 
 ### Sviluppatori centrali (in ordine di apparizione):
 
-- Andrea Bonanni (original author): <bonandry@gmail.com>
-- Suru++ Project (co-autore and collaboratore): <suru-plus@users.noreply.github.com>
+- Andrea Bonanni (autore originale): <bonandry@gmail.com>
+- Suru++ Project (coautore e collaboratore): <suru-plus@users.noreply.github.com>
 
 ### Collaboratori:
 

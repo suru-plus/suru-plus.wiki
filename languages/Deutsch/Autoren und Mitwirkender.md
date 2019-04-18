@@ -1,30 +1,30 @@
-The FreeDesktop Suru icon set is designed and developed by:
+Das Icons-thema Suru der FreeDesktop wurde entworfen und entwickelt von:
 - Sam Hewitt: <sam@snwh.org>
 
-The original Suru icon set and concept was created by:
+Das originale Suru Icons-Thema und -Konzept wurden erstellt von:
 - Matthieu James
-- Canonical Design Team
+- Canonical Designmannschaft
 
-Apps, devices and places icons are inspired by Papirus icons created by:
+Icons von `apps`, `devices` und `places` sind von Papirus-Icons inspiriert, die erstellt wurden von:
 - Alexey Varfolomeev: [@varlesh](https://github.com/varlesh)
 
-Devices icons are inspired by La Capitaine created by:
+Die Icons von `devices` sind von La Capitaine inspiriert, die erstellt wurden von:
 - Keefer Rourke: <mail@krourke.org>
 
-Emoji icons are derived from the Twenoji created by:
-- Twitter Team
+Emoji-Icons werden aus dem Twemoji abgeleitet, die erstellt wurden von:
+- Twitter Mannschaft
 
-Mimetype icons are based on Numix mimetypes icons created by:
-- Numix Team
+Die Icons von `mimetypes", basieren auf die Numix-Icons von `mimetypes`, die erstellt wurden von:
+- Numix Mannschaft
 
-Star Wars icon (Poe Daemon) created by:
+Icon von Star Wars (Poe Daemon) erstellt von:
 - Diego Carbonell: <https://www.behance.net/diegocarbonell>
 
-### Core developers (in order of appearance):
-- Andrea Bonanni (original author): <bonandry@gmail.com>
-- Suru++ Project (co-author and collaborator): <suru-plus@users.noreply.github.com>
+### Hauptentwickler
+- Andrea Bonanni (originaler Autor): <bonandry@gmail.com>
+- Suru++ Project (Mitautor und Mitwirkender): <suru-plus@users.noreply.github.com>
 
-### Collaborators and Contributors:
+### Mitwirkender:
 - Chris Escarra: [@ChrisP4](https://github.com/ChrisP4)
 - James Cuénod [@jcuenod](https://github.com/jcuenod)
 - Jonas Gierer: [@jgierer12](https://github.com/jgierer12)

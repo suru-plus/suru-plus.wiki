@@ -4,56 +4,55 @@
 
 ### Firefox
 
-1. Go to `/usr/share/applications/`;
-2. Go to the desktop file `Firefox`;
-3. Open the file with your favourite text editor;
-4. Find `Icon=` and replace it with one of three alternatives: `Icon=firefox` or `Icon=firefox-mozilla` or `Icon=firefox-traditional`. Save it.
+1. Gehe zum Ordner `/usr/share/applications/`;
+2. Gehe zur Datei `.desktop` von Firefox;
+3. Öffne die Datei mit deinem liebstem Texteditor;
+4. Finde `Icon=` und ersetze es durch eine von drei Alternativen: `Icon=firefox` oder `Icon=firefox-mozilla` oder `Icon=firefox-traditional`. Speicher dies.
 
-### Alternative icon
+### Alternatives Icon
 
-1. Open the terminal and run `cd ~/Suru++/apps/scalable/`;
-2. Inside this directory, download and save the script in the terminal:
+1. Öffne das Terminal und führe `cd ~/Suru++/apps/scalable/` aus;
+2. In diesem Ordner herunter, Um das Script in herunterzuladen und speichern, führe auf dem Terminal aus:
 
    ```
    wget https://raw.githubusercontent.com/suru-plus/suru-plus/master/tools/alternative-icon.sh
    ```
 
-3. Make it executable and trusted:
+3. Mache es ausführbar und vertrauenswürdig:
 
    ```
    chmod a+x alternative-icon.sh
    ```
 
-4. Run the script:
+4. Führe das Script aus:
 
    ```
    ./alternative-icon.sh
    ```
 
-   You will be asked, for example:
-
+   Du wirst gefragt, zum Beispiel:
 
 	```bash
 	~/alt-icon.sh
-	=> Old symlink
+	=> Alte symbolische Verknüpfung
 	user.svg
-	=> New symlink
+	=> Neue symbolische Verknüpfung
 	user-alt1.svg
 	```
 
-	If you do not like one alternate and want to try another, run like:
+	Wenn du diese Alternative magst und eine andere probieren möchtest, führe so aus:
 
 	```bash
-	=> Old symlink
+	=> Alte symbolische Verknüpfung
 	user-alt1.svg
-	=> New symlink
+	=> Neue symbolische Verknüpfung
 	user-alt2.svg
 	```
 
-### File manager icon
+### Dateiverwaltung-Icon
 
-1. Go to the folder `/usr/share/applications`, for example, if you want to change the default icon of Nautilus, your favourite file manager, find `nautilus.desktop`
-2. Run as `sudo` and change `Icon=` to any of these:
+1. Gehe zum Ordner `/usr/share/applications`, zum Beispiel, wenn du das Standard-Icon von Nautilus, dein liebster Dateiverwaltung, ändern möchtest, finde `nautilus.desktop`;
+2. Führe wie `sudo` aus und ersetze die Option `Icon=` durch eine dieser:
 
  * `Icon=file-manager`
  * `Icon=caja`
@@ -62,5 +61,4 @@
  * `Icon=spacefm-find`
  * `Icon=thunar`
 
-
-Remember that if you install a new update of your system, these desktop files will revert to the original icon name. Move them to `~./local/share/applications`. Note that after the upgrade of your system, it will add automatically the desktop files in the `/usr/share/applications`, so you need to remove them again.
+Merke, dass wenn du ein neues Update deines Systems installierst, diese Dateien `.desktop` werden neu mit dem originalem Namen geändert. Stelle sie zum Ordner `~./local/share/applications`. Beobachte dass, beim Upgrade deines Systems, es wird automatisch die Dateien `.desktop` zum `/usr/share/applications` hinzufügen, damit du neu sie löschen musst.

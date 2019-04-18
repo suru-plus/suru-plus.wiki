@@ -1,32 +1,32 @@
-You will receive daily or weekly the latest commits directly from this repository (independently of your distribution). It is important to observe that the beta version may show some unstability, bugs and broken something. 
+Du erhältst täglich oder wöchentlich die neuesten Commits direkt aus diesem Repository (unabhängig von deiner Distribution). Es ist wichtig zu merken, dass die Betaversion einige Instabilitäten, Fehler und kaputt etwas hat.
 
-**NOTE:** Use the same command to update the icon theme.
+**MERKEN:** Verwende den gleichen Befehl, um das Icons-Thema zu aktualisieren.
 
-### ROOT directory (recommended)
+### Verzeichnis ROOT (empfohlen)
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta sh
 ```
 
-### HOME directory for GTK
+### Verzeichnis HOME für GTK
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.icons" sh
 ```
 
-### HOME directory for KDE
+### Verzeichnis HOME für KDE
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.local/share/icons" sh
 ```
 
-### \*BSD systems
+### Systemen \*BSD
 
 ``` TAG=beta
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="/usr/local/share/icons" sh
 ```
 
-### Uninstall
+### Deinstallieren
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env uninstall=true sh

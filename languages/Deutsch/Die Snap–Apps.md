@@ -1,4 +1,4 @@
-Leider die von Snap-Apps fast kompatibel mit keinen Ikonenthemen sind, da die Iconspfade der Snap-Apps fest einprogrammiert werden und ihre Dateien `.desktop` nicht gehostet werden im Ordner  `~/.local/share/applications` oder `/usr/share/applications`.
+Leider die von Snap-Apps fast kompatibel mit keinen Icons-Themen sind, da die Icons-Pfade der Snap-Apps fest einprogrammiert werden und ihre Dateien `.desktop` nicht im Ordner `~/.local/share/applications` oder `/usr/share/applications` gehostet werden.
 
 Um dies aufzuklären, folge bitte den Anweisungen:
 
