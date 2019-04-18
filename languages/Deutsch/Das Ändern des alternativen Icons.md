@@ -1,6 +1,6 @@
 - [Firefox](#firefox)
-- [Alternative icon](#alternative-icon)
-- [File manager icon](#file-manager-icon)
+- [Alternatives Icon](#alternatives-icon)
+- [Dateiverwaltung-Icon](#dateiverwaltung-icon)
 
 ### Firefox
 

@@ -4,4 +4,4 @@ The instructions and design guidelines were moved to the site page [Suru++ Site 
 
 ## Toolkit
 
-You can find the files and palettes in the [templates folder at Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates).
+You can find the files and palettes in the [`templates` folder at Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates).

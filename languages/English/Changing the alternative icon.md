@@ -5,14 +5,14 @@
 ### Firefox
 
 1. Go to `/usr/share/applications/`;
-2. Go to the desktop file `Firefox`;
+2. Go to the `.desktop` file of Firefox app;
 3. Open the file with your favourite text editor;
 4. Find `Icon=` and replace it with one of three alternatives: `Icon=firefox` or `Icon=firefox-mozilla` or `Icon=firefox-traditional`. Save it.
 
 ### Alternative icon
 
 1. Open the terminal and run `cd ~/Suru++/apps/scalable/`;
-2. Inside this directory, download and save the script in the terminal:
+2. To download and save inside this folder, run the script:
 
    ```
    wget https://raw.githubusercontent.com/suru-plus/suru-plus/master/tools/alternative-icon.sh
@@ -52,7 +52,7 @@
 
 ### File manager icon
 
-1. Go to the folder `/usr/share/applications`, for example, if you want to change the default icon of Nautilus, your favourite file manager, find `nautilus.desktop`
+1. Go to the folder `/usr/share/applications`, for example, if you want to change the default icon of Nautilus, your favourite file manager, find `nautilus.desktop`;
 2. Run as `sudo` and change `Icon=` to any of these:
 
  * `Icon=file-manager`
@@ -61,6 +61,5 @@
  * `Icon=nemo`
  * `Icon=spacefm-find`
  * `Icon=thunar`
-
 
 Remember that if you install a new update of your system, these desktop files will revert to the original icon name. Move them to `~./local/share/applications`. Note that after the upgrade of your system, it will add automatically the desktop files in the `/usr/share/applications`, so you need to remove them again.
