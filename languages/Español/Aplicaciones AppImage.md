@@ -1,14 +1,14 @@
-With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`.
+Con AppImageLauncher instalado, si haces un clic en una AppImage, ella es integrada automáticamente a la `~/Applications`, y los archivos de escritorio son creados automáticamente en la `~/local/share/applications`. Pero si modifica uno de los archivos de `.desktop` de la aplicación AppImage para corregir la ruta del icono, AppImageLauncher revierte automáticamente el archivo `.desktop` al original y mantiene nuevamente la ruta del icono duramente codificada. También elimina la opción `StartupWMClass`. Te recomendamos eliminar `AppImageLauncher`.
 
-1. Remove `appimagelauncher` via terminal;
-2. Create `~/Applications/AppImages/`, move all AppImages to this folder. Make all AppImages executable and trusted:
+1. Elimina `appimagelauncher` en la terminal;
+2. Crea `~/Applications/AppImages/`, pon todas las AppImages para esta carpeta. Haz que todas las AppImages sean ejecutables y confiables:
 
 ```bash
-chmod a+x *.AppImage
+chmod a+x *.AppImag
 ```
 
-3. Reboot;
-4. Create the desktop files manually in the directory `~/.local/share/applications`. Do not forget of adding the option `StartupWNClass` or the icon will be unrecognised or ugly. The desktop file, for example, `ColourPicker.desktop`, should be like:
+1. Reinicia;
+2. Crea los archivos `.desktop` manualmente en la carpeta `~/.local/share/applications`. No te olvides de añadir la opción `StartupWNClass` o el icono será no reconocido o feo. El archivo `.desktop`, por ejemplo, `ColourPicker.desktop`, debería ser así: 
 
 ```
 [Desktop Entry]
@@ -36,13 +36,13 @@ X-GNOME-FullName[en_GB] = Minimal Colour Picker
 X-DBUS-ServiceName = ColorPicker
 ```
 
-And run `update-desktop-database`.
+Y ejecuta el comando
 
-**Tips**
+**Sugerencias**
 
-1. To know which `StartupWNClass` name, for example,
-  * See in bold: <b><code>ColorPicker</b>.AppImage</code>;
-  * If it does not work, you need to extract the AppImage to figure the `bin` shell name;
-  * If it does not work yet, check the title name in the panel when you open the AppImage app.
-2. If you are foreigner and want comment and name in your native language, you can add, for example, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` and `X-GNOME-FullName[en_GB]`. If to Spanish, it would be `[es]`, and to Spanish from Mexico, `[es_MX]`.
-3. The AppImage names should remain original, but if you want to rename, you are free, but for the `StartupWNClass` name, you need to put the original name of that AppImage as see in the item 1 above.
+1. Para descubrir el nome de la `StartupWNClass`, por ejemplo,
+  * Ve en negrita: <b><code>ColorPicker</b>.AppImage</code>;
+  * Si no funciona, necesitas extraer AppImage para descubrir el nombre del shell `bin`;
+  * Si aún no funciona, verifica el nombre del título en el panel cuando abres la aplicación AppImage.
+2. Si eres extranjero y deseas comentar y nombrar en tu idioma nativo, puedes agregar, por ejemplo, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` y `X-GNOME-FullName[en_GB]`. Se para español de España, sería `[es]`, y para español de México, sería `[es_MX]`.
+3. Los nombres de las AppImage deben permanecer originales, pero si deseas cambiar el nombre, eres libre, pero para el nombre de la `StartupWMClass`, debes poner el nombre original de esa AppImage como ves en el elemento 1.

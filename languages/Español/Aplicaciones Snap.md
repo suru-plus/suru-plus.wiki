@@ -1,26 +1,26 @@
-Unfortunately the snap-built apps are not supported almost by any icons themes, because the icons paths of apps installed via Snap are hardcoded and their desktop files are not hosted in the folder `~/.local/share/applications` or `/usr/share/applications`.
+Desafortunadamente, las aplicaciones de Snap no son compatibles con la mayoría de los temas de los íconos, porque las rutas de los íconos de las aplicaciones de Snap están duramente codificadas y sus archivos `.desktop` no están alojados en la carpeta `~/.local/share/applications` o `/usr/share/applications`.
 
-To solve it, please follow the instructions:
+Para resolverlo, por favor sigue las instrucciones:
 
-1. Do:
+1. Haz:
 
 ```bash
-# Copy all desktop files of all snap-built apps to "~/.local/share/applications"
+# Copie todos los archivos `.desktop` de todas las aplicaciones de Snap para "~/.local/share/applications"
 sudo cp /var/lib/snapd/desktop/applications/*.desktop ~/.local/share/applications
-# To make the files publically accessible
+# Para que los archivos sean de acceso público y editables
 sudo chmod -R 777 ~/.local/share/applications
-# To remove the duplicates
+# Para eliminar los duplicados
 sudo rm /var/lib/snapd/desktop/applications/*.desktop
 ```
 
-2. Go to the directory  `~/.local/share/applications`;
-3. Open each desktop file of Snap app with your favourite text editor and modify the encoded path of `Icon` to the simple path with no extension. For example, if you use Insomnia:
+2. Va a la carpeta `~/.local/share/applications`;
+3. Abre cada archivo `.desktop` de aplicación de Snap con tu editor de texto favorito y modifica la ruta duramente codificada de `Icon=` para la ruta simple sin extensión. Por ejemplo, si usas Insomnia:
 
 ```bash
-# Replace...
+# Reemplaza...
 Icon=snap/icons/icon.png
-# for
+# por
 Icon=insomnia
 ```
 
-4. Run `update-desktop-database` to refresh the list of desktop files in the terminal.
+4. Ejecuta `update-desktop-database` para actualizar la lista de archivos `.desktop` en la terminal.

@@ -1,0 +1,12 @@
+{
+  "spellright.language": [
+    "es_ES"
+  ],
+  "spellright.documentTypes": [
+    "css",
+    "html",
+    "markdown",
+    "latex",
+    "python"
+  ]
+}
