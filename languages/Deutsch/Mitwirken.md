@@ -1,7 +1,7 @@
-## Design Guidelines
+## Designrichtlinien
 
-The instructions and design guidelines were moved to the site page [Suru++ Site – Design Guidelines](https://suru-plus.github.io/suru-plus-site/guidelines.html).
+Die Anweisungen und Designrichtlinien wurden zu der Webseite [Suru++ Site – Design Guidelines](https://suru-plus.github.io/suru-plus-site/guidelines.html) platziert.
 
 ## Toolkit
 
-You can find the files and palettes in the [templates folder at Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates).
+Du kannst die Dateien und Farbpalette im [Ordner `templates` beim Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates) finden.

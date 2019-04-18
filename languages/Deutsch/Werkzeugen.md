@@ -1,19 +1,19 @@
-* `alternative-icon.sh` – allows you to change the alternative icon;
-* `build_color_folders.sh` – generates new folders colours;
-* `build_gradient_folders.sh` – replaces the gradient of folders:
-  * The default folder is `folder-discodingo`;
-  * Remember to copy the folder `discodingo` from the folder `folders` at this repository to a new safe folder. Inside the safe folder, you can replace the gradient colours;
-  * After it, use KRename to rename the `discodingo` with your new name. Some icons will be broken, but you can fix it, using the command in the terminal: `rename -s 'discodingo' -- 'your_new_name' *.svg`;
-* `ffsvg.sh PATH...` – finds, fixes and cleans SVG files;
-* `_clean_attrs.sed` – removes unused attributes and attributes with default values from elements inside SVG files (part of `ffsvg.sh`);
-* `_clean_style_attr.sed` – removes unused properties and properties with default values from style attributes inside SVG files (part of `ffsvg.sh`);
-* `_fix_color_scheme.sh FILE...` – looks in the SVG files for certain colours and replaces them with the corresponding stylesheet class. Fixes a colour scheme after Inkscape (part of `ffsvg.sh`);
+* `alternative-icon.sh` – lässt, dass du den alternative Icon änderst zu.
+* `build_color_folders.sh` – erzeugt neue Farbordner;
+* `build_gradient_folders.sh` – ersetzt die Ordner Farbverläufe:
+  * Der Standardordner ist `folder-discodingo`;
+  * Merke, den Ordner `discodingo` zu kopieren, aus dem Ordner `folders` bei diesem Repository, zum neuen sicheren Ordner. In der sicheren Ordner, du kannst die Farbverläufe ersetzen;
+  * Danach, verwende KRename `discodingo` mit deinem neuen Namen zu benennen. Einige Icons werden defekt werden, aber du kannst sie korrigieren, das Kommando auf dem Terminal verwenden: `rename -s 'discodingo' -- 'dein_neue_name' *.svg`;
+* `ffsvg.sh PATH...` – findet, korrigiert und reinigt die SVG Dateien;
+* `_clean_attrs.sed` – löscht nicht verwendete Attribute und Attribute mit Standardwerten aus Elementen in SVG-Dateien (Teil von `ffsvg.sh`);
+* `_clean_style_attr.sed` – löscht nicht verwendete Eigenschaften und Eigenschaften mit Standardwerten aus den Stilattributen in SVG-Dateien (Teil von `ffsvg.sh`);
+* `_fix_color_scheme.sh FILE...` – sucht in den SVG-Dateien für bestimmten Farben und ersetzt sie durch die entsprechende Stylesheet-Klasse. Korrigiert ein Farbschema nach Inkscape (Teil von ffsvg.sh);
 * `_scour.sh FILE...` – Scour wrapper (part of `ffsvg.sh`);
-* `_svgo.yml` – [SVGO](https://github.com/svg/svgo) configuration (part of `ffsvg.sh`).
+* `_svgo.yml` – Aufbau [SVGO](https://github.com/svg/svgo) (Teil von `ffsvg.sh`).
 
-## Useful snippets
+## Nützliche Snippets
 
-Optimise and fix SVG files that are added or modified but not committed (recommended)
+Das Optimieren und das Korrigieren der SVG-Dateien, die hinzugefügt oder geändert, aber nicht in das Repository hochgeladen werden (empfohlen)
 
 ```
 git status --porcelain | awk '/A|M/{print $2}' | xargs ./tools/ffsvg.sh
