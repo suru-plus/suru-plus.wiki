@@ -8,8 +8,10 @@
 * `_clean_attrs.sed` – löscht nicht verwendete Attribute und Attribute mit Standardwerten aus Elementen in SVG-Dateien (Teil von `ffsvg.sh`);
 * `_clean_style_attr.sed` – löscht nicht verwendete Eigenschaften und Eigenschaften mit Standardwerten aus den Stilattributen in SVG-Dateien (Teil von `ffsvg.sh`);
 * `_fix_color_scheme.sh FILE...` – sucht in den SVG-Dateien für bestimmten Farben und ersetzt sie durch die entsprechende Stylesheet-Klasse. Korrigiert ein Farbschema nach Inkscape (Teil von ffsvg.sh);
-* `_scour.sh FILE...` – Scour wrapper (part of `ffsvg.sh`);
+* `_scour.sh FILE...` – Wrapper-Klass Scour (Teil von `ffsvg.sh`);
 * `_svgo.yml` – Aufbau [SVGO](https://github.com/svg/svgo) (Teil von `ffsvg.sh`).
+
+**Merke, dass SVGO mehr empfohlen als Scour ist. Du musst SVGO über `npm` vorher installieren.**
 
 ## Nützliche Snippets
 

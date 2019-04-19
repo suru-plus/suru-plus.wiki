@@ -11,6 +11,8 @@
 * `_scour.sh FILE...` – Scour wrapper (part of `ffsvg.sh`);
 * `_svgo.yml` – [SVGO](https://github.com/svg/svgo) configuration (part of `ffsvg.sh`).
 
+**Note that SVG0 is more recommended than Scour. You must install SVGO via `npm` before.**
+
 ## Useful snippets
 
 Optimise and fix SVG files that are added or modified but not committed (recommended)

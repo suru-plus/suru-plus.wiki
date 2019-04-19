@@ -8,12 +8,14 @@
 * `_clean_attrs.sed` – rimuove gli attributi non utilizzati e gli attributi con i valori predefiniti dagli elementi nei file SVG (parte di `ffsvg.sh`);
 * `_clean_style_attr.sed` – rimuove le proprietà non utilizzate e le proprietà con i valori predefiniti dagli attributi di stile  nei file SVG (parte di`ffsvg.sh`);
 * `_fix_color_scheme.sh FILE...` – cerca nei file SVG per determinati colori e li sostituisce con la corrispondente classe del foglio di stile. Corregge una combinazioni/schema di colori dopo Inkscape (parte di `ffsvg.sh`);
-* `_scour.sh FILE...` – Scour wrapper (parte di `ffsvg.sh`);
+* `_scour.sh FILE...` – classe *wrapper* Scour (parte di `ffsvg.sh`);
 * `_svgo.yml` – configurazione dello [SVGO](https://github.com/svg/svgo) (parte di `ffsvg.sh`).
+
+**Osserva che SVG0 è più raccomandato di Scour. Devi installare SVGO tramite `npm` prima.**
 
 ## *Snippet* utili
 
-Ottimizza e correggi i file SVG aggiunti o modificati ma non consegnati (raccomandato)
+Ottimizza e correggi i file SVG aggiunti o modificati ma non caricati nel repository (raccomandato)
 
 ```
 git status --porcelain | awk '/A|M/{print $2}' | xargs ./tools/ffsvg.sh
