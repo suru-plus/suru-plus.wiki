@@ -1,12 +1,21 @@
 {
-  "spellright.language": [
-    "es_ES"
+  "markdown.styles": 
+  [
+    "/home/suru-plus/GitHub/suru-plus.wiki/markdown-preview.css"
   ],
-  "spellright.documentTypes": [
+  "spellright.language": 
+  [
+    "en_GB",
+    "es_ES",
+    "it_IT"
+  ],
+  "spellright.documentTypes": 
+  [
     "css",
     "html",
     "markdown",
     "latex",
+    "php",
     "python"
-  ]
+  ],
 }

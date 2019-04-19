@@ -1,4 +1,4 @@
-Because the desktop files use the 16px icons of `actions`, `mimetypes`, `panel` and `places` and not the icons of `apps` and `categories`. Therefore, you need to change manually the icon names in the desktop files to catch the icons of `apps`. You can pick of categoric and generic icons:
+Porque los archivos `.desktop` usan los íconos 16px de `actions`, `mimetypes`, `panel` y `places` y no los íconos de `apps` y `categories`. Por lo tanto, debes cambiar manualmente los nombres de los íconos en los archivos `.desktop` para capturar los íconos de `apps`. Puedes escoger iconos categóricos y genéricos:
 
 <table>
   <tbody>
