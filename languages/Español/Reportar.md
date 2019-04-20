@@ -1,16 +1,16 @@
-Report, but please provide well-detailed information. It is required to write in Dutch, English, French, German, Italian, Portuguese or Spanish.
+Reporta, pero con información bien detallada. Eres requerido a escribir en alemán, español, francés, holandés, inglés, italiano o portugués.
 
-Before creating a new issue ensure that:
+Antes de crear un nuevo *issue*, asegúrate de que:
 
-- The icon request is not a duplicate;
-- The title contains application or icon name (for example: `[Icon request] Boostnote`).
+- La solicitud de icono no es un duplicado;
+- El título contiene el nombre de la aplicación o del icono (por ejemplo: `[Solicitud del icono] Boostnote`).
 
-**NOTE**: You'll find most of necessary entries for the icon request in a app's desktop file, usually placed in the `/usr/share/applications/` or `~/.local/share/applications` folder (for example: `/usr/share/applications/firefox.desktop`).
+**NOTA:** Encontrarás la mayoría de las entradas necesarias para la solicitud de ícono en el archivo `.desktop` de una aplicación, que generalmente se encuentra en la carpeta `/usr/share/applications/` o `~/.local/share/applications` (por ejemplo: `/usr/share/applications/firefox.desktop`).
 
-- App Name
-- Icon Name
-- Description
-- Webpage (optional)
-- Original Icon
+- Nombre de la aplicación
+- Nombre del icono
+- Descripción
+- Pagina del site (opcional)
+- Icono original
 
-Upload (or just drag and drop) the original app icon below.
+Carga (o simplemente arrastra y suelta) el ícono original de la aplicación aquí.

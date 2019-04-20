@@ -1,32 +1,32 @@
-Use the scripts to install the latest version directly from this repository (independently of your distribution):
+Usa los *scripts* para instalar la última versión directamente de este repositorio (independientemente de tu distribución):
 
-**NOTE:** Use the same command to update the icon theme.
+**NOTA:** Usa el mismo comando para actualizar el tema del iconos.
 
-### ROOT directory (recommended)
+### Directorio `root` (recomendado)
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | sh
 ```
 
-### HOME directory for GTK
+### Directorio `home` para GTK
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | env DESTDIR="$HOME/.icons" sh
 ```
 
-### HOME directory for KDE
+### Directorio `home` para KDE
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | env DESTDIR="$HOME/.local/share/icons" sh
 ```
 
-### \*BSD systems
+### Sistemas \*BSD
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | env DESTDIR="/usr/local/share/icons" sh
 ```
 
-### Uninstall
+### Desinstallación
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | env uninstall=true sh
