@@ -18,4 +18,4 @@
 * [Contribuyendo](Contribuyendo)
 * [Autores y Contribuidores](Autores-y-Contribuidores)
 * [Registro de Cambios](Registro-de-Cambios)
-* [Honores y Licencias](_Footer)
+* [Honores y Licencias](Honores-y-Licencias)
