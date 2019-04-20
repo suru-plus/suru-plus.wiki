@@ -8,7 +8,7 @@ The original Suru icons set and concept were created by:
 The `apps`, `devices` and `places` icons are inspired by Papirus icons created by:
 - Alexey Varfolomeev: [@varlesh](https://github.com/varlesh)
 
-T `devices` icons are inspired by La Capitaine created by:
+The `devices` icons are inspired by La Capitaine created by:
 - Keefer Rourke: <mail@krourke.org>
 
 Emoji icons are derived from the Twemoji created by:
