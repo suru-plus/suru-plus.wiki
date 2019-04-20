@@ -1,3 +1,3 @@
-Please visit the [release list](/suru-plus/suru-plus/releases) to see the changelogs.
+Veuillez visiter la [liste des versions](/suru-plus/suru-plus/releases) pour voir les journal des modifications. 
 
-Or see the [full changelog](/suru-plus/suru-plus/blob/master/CHANGELOG.md).
+Ou consultez le [journal des modifications complet](/suru-plus/suru-plus/blob/master/CHANGELOG.md).
