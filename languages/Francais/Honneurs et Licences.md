@@ -8,4 +8,4 @@
 * MIT © Twemoji par Équipe Twitter.
 
 <hr>
-<sup>1</sup> Gravit Designer has a special agreement with Icons 8 and allows the Pro user of Gravit Designer to use any icon without attribution and to sub-licence under an open source licence. See the <a href="https://discuss.gravit.io/t/licence-of-icons/2767">topic here</a>.
+<sup>1</sup> Gravit Designer a un accord spécial avec l’équipe Icons 8 et permet à l'utilisateur Pro de Gravit Designer d’utiliser n’importe quelle icône sans attribution et de sous-licencier sous une licence *open source*. Voyez le <a href="https://discuss.gravit.io/t/licence-of-icons/2767">sujet ici</a> (en anglais).
