@@ -1,32 +1,32 @@
-You will receive daily or weekly the latest commits directly from this repository (independently of your distribution). It is important to observe that the beta version may show some unstability, bugs and broken something. 
+U zult dagelijks of wekelijks de laatste *commits* rechtstreeks vanuit deze repository (onafhankelijk van uw distributie) ontvangen. Het is belangrijk om te zien dat de bètaversie mogelijk onstabiliteit, fouten en iets kapot vertoont.
 
-**NOTE:** Use the same command to update the icon theme.
+**AANDACHT:** Gebruik dezelfde opdracht om het pictogramenthema bij te werken.
 
-### ROOT directory (recommended)
+### Map `root` (aanbevolen)
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta sh
 ```
 
-### HOME directory for GTK
+### Map `home` voor GTK
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.icons" sh
 ```
 
-### HOME directory for KDE
+### Map `home` voor KDE
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="$HOME/.local/share/icons" sh
 ```
 
-### \*BSD systems
+### Systemen \*BSD 
 
 ``` TAG=beta
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env DESTDIR="/usr/local/share/icons" sh
 ```
 
-### Uninstall
+### Deïnstallatie
 
 ```
 wget -qO- https://raw.githubusercontent.com/suru-plus/suru-plus/master/install.sh | TAG=beta env uninstall=true sh

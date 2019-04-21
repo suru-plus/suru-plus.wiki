@@ -1,1 +1,1 @@
-Please visit directly the tutorial at the repository [Suru++ Folders](https://github.com/suru-plus/suru-plus-folders). The tutorial is translated in 7 languages.
+Alstublieft ga rechtstreeks naar de tutorial in de repository [Suru++ Mappen](https://github.com/suru-plus/suru-plus-folders). De tutorial is vertaald in 7 talen.

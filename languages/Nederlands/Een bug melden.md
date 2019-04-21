@@ -1,16 +1,15 @@
-Report, but please provide well-detailed information. It is required to write in Dutch, English, French, German, Italian, Portuguese or Spanish.
+Meld, maar met goed gedetailleerde informatie. Het is verplicht om te schrijven in het Duits, Engels, Frans, Italiaans, Nederlands, Portugees of Spaans.
 
-Before creating a new issue ensure that:
+Voor u een nieuw issue maakt, moet u ervoor zorgen dat:
 
-- The icon request is not a duplicate;
-- The title contains application or icon name (for example: `[Icon request] Boostnote`).
+- Het pictogramverzoek is geen duplicaat;
+- De titel bevat de naam van de app of het pictogram (bijvoorbeeld: `[Pictogramverzoek] Boostnote`).
 
-**NOTE**: You'll find most of necessary entries for the icon request in a app's desktop file, usually placed in the `/usr/share/applications/` or `~/.local/share/applications` folder (for example: `/usr/share/applications/firefox.desktop`).
+**AANDACHT:** U vindt de meeste benodigde trefwoordjes voor het pictogramverzoek in het `.desktop` bestand van een app, meestal geplaatst in de map `/usr/share/applications/` of `~/.local/share/applications` (bijvoorbeeld: `/usr/share/applications/firefox.desktop`).
+- Naam van de app
+- Naam van het pictogram
+- Beschrijving
+- Webpagina (optioneel)
+- Origineel pictogram
 
-- App Name
-- Icon Name
-- Description
-- Webpage (optional)
-- Original Icon
-
-Upload (or just drag and drop) the original app icon below.
+Upload het originele app-pictogram hieronder.

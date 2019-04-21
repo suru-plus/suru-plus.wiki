@@ -1,26 +1,26 @@
-Unfortunately the Snap apps are not supported almost by any icons themes, because the icons paths of apps installed via Snap are hardcoded and their desktop files are not hosted in the folder `~/.local/share/applications` or `/usr/share/applications`.
+Helaas zijn de Snap-apps bijna niet compatibele meet enige pictogrammenthema's, omdat de pictogrammenpaden van Snap-apps hard gecodeerd zijn en hun `.desktop` bestanden niet worden gehost in de map `~/.local/share/applications` of `/usr/share/applications`.
 
-To solve it, please follow the instructions:
+Volg de instructies om het probleem op te lossen:
 
-1. Do:
+1. Maak:
 
 ```bash
-# Copy all desktop files of all Snap apps to "~/.local/share/applications"
+# Kopieer alle `.desktop` bestanden van alle Snap-apps naar ~/.local/share/applications"
 sudo cp /var/lib/snapd/desktop/applications/*.desktop ~/.local/share/applications
-# To make the files publically accessible
+# Om de bestanden openbaar toegankelijk te maken
 sudo chmod -R 777 ~/.local/share/applications
-# To remove the duplicates
+# Om de duplicaten te verwijderen
 sudo rm /var/lib/snapd/desktop/applications/*.desktop
 ```
 
-2. Go to the directory  `~/.local/share/applications`;
-3. Open each desktop file of Snap app with your favourite text editor and modify the hardcoded path of `Icon` to the simple path with no extension. For example, if you use Insomnia:
+1. Ga naar de map `~/.local/share/applications`;
+2. Open elk `.desktop` bestand van Snap-app met uw favoriete teksteditor en vervang het hard gecodeerd pad van `Icon` vor het gemakkelijke pad zonder extensie. Als u bijvoorbeeld Insomnia gebruikt:
 
 ```bash
-# Replace...
+# Vervang...
 Icon=snap/icons/icon.png
-# for
+# voor
 Icon=insomnia
 ```
 
-1. Run the command `update-desktop-database` in the terminal to refresh the list of desktop files.
+1. Voer de opdracht `update-desktop-database` uit in de terminal om de lijst van `.desktop` bestanden bij te werken.
