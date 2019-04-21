@@ -1,4 +1,4 @@
-Vous recevrez quotidiennement ou hebdomadairement les derniers *commits* directement à partir de ce dépôt (indépendamment de votre distribution). Il est important de noter que la version bêta peut montrer une certaine instabilité, des *bugs* et quelque chose de cassé.
+Vous recevrez quotidiennement ou hebdomadairement les derniers *commits* directement à partir de ce dépôt (indépendamment de votre distribution). Il est important de noter que la version bêta peut montrer une certaine instabilité, des *bogues* et quelque chose de cassé.
 
 **REMARQUE:** Utilisez la même commande pour mettre à jour le thème des icônes.
 
