@@ -1,59 +1,59 @@
 - [Firefox](#firefox)
-- [Alternative icon](#alternative-icon)
-- [File manager icon](#file-manager-icon)
+- [Alternatief pictogram](#alternatief-pictogram)
+- [Bestandsbeheerder-pictogram](#bestandsbeheerder-pictogram)
 
 ### Firefox
 
-1. Go to `/usr/share/applications/`;
-2. Go to the `.desktop` file of Firefox app;
-3. Open the file with your favourite text editor;
-4. Find `Icon=` and replace it with one of three alternatives: `Icon=firefox` or `Icon=firefox-mozilla` or `Icon=firefox-traditional`. Save it.
+1. Ga naar de map `/usr/share/applications/`;
+2. Ga naar de `.desktop` bestand van de app Firefox;
+3. Open de bestand met uw favoriete teksteditor;
+4. Vind `Icon=` en vervang het door een van de drie alternatieven: `Icon=firefox` of `Icon=firefox-mozilla` of `Icon=firefox-traditional`. Sla het op.
 
-### Alternative icon
+### Alternatief pictogram
 
-1. Open the terminal and run `cd ~/Suru++/apps/scalable/`;
-2. To download and save inside this folder, run the script:
+1. Open de terminal en voer de opdracht `cd ~/Suru++/apps/scalable/` uit;
+2. Om te downloaden en op te slaan in deze map, voert u het *script* uit:
 
    ```
    wget https://raw.githubusercontent.com/suru-plus/suru-plus/master/tools/alternative-icon.sh
    ```
 
-3. Make it executable and trusted:
+3. Maak het uitvoerbaar en vertrouwd:
 
    ```
    chmod a+x alternative-icon.sh
    ```
 
-4. Run the script:
+4. Voer het *script* uit:
 
    ```
    ./alternative-icon.sh
    ```
 
-   You will be asked, for example:
+   U zult gevraagd worden, bijvoorbeeld:
 
 
 	```bash
 	~/alt-icon.sh
-	=> Old symlink
+	=> Oude symbolische link
 	user.svg
-	=> New symlink
+	=> Nieuwe symbolische link
 	user-alt1.svg
 	```
 
-	If you do not like one alternate and want to try another, run like:
+	Als u niet van dit alternatief houdt en een andere wilt proberen, voer dan uit:
 
 	```bash
-	=> Old symlink
+	=> Oude symbolische link
 	user-alt1.svg
-	=> New symlink
+	=> Nieuwe symbolische link
 	user-alt2.svg
 	```
 
-### File manager icon
+### Bestandsbeheerder-pictogram
 
-1. Go to the folder `/usr/share/applications`, for example, if you want to change the default icon of Nautilus, your favourite file manager, find `nautilus.desktop`;
-2. Run as `sudo` and change `Icon=` to any of these:
+1. Ga naar de map `/usr/share/applications`, bijvoorbeeld, als u het standaardpictogram van Nautilus wilt wijzigen, uw favoriete bestandsbeheerder, vind `nautilus.desktop`;
+2. Voer als `sudo` uit en vervang `Icon=` door een van deze:
 
  * `Icon=file-manager`
  * `Icon=caja`
@@ -62,4 +62,4 @@
  * `Icon=spacefm-find`
  * `Icon=thunar`
 
-Remember that if you install a new update of your system, these desktop files will revert to the original icon name. Move them to `~./local/share/applications`. Note that after the upgrade of your system, it will add automatically the desktop files in the `/usr/share/applications`, so you need to remove them again.
+Herinner dat als u een nieuwe bijwerking van uw systeem installeert, zullen deze `.desktop` bestanden terugkeren naar de originele pictogramnaam. Verplaats ze naar `~./local/share/applications`. Merk op dat na de *upgrade* van uw systeem, het automatisch de `.desktop` bestanden in de `/usr/share/applications` zal toevoegen, dus u moet ze weer verwijderen.

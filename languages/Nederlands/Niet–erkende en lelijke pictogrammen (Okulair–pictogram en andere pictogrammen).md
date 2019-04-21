@@ -1,5 +1,5 @@
-Not just Suru++ 25 and Suru++ Ubuntu, it also affects Antü, Flat Remix, La Capitaine, Newaita, Numix, Papirus, and Zafiro icons theme. It is a missed `StartupWMClass` option in the desktop files in KDE and an icon cache bug in GNOME and KDE. 
+Niet alleen Suru++ 25 en Suru++ Ubuntu, maar het tast ook de pictogrammenthema's aan, zoals Antü, Flat Remix, La Capitaine, Newaita, Numix, Papirus en Zafiro. Het is een gemiste `StartupWMClass` optie in de `.desktop` bestanden in KDE en een pictogram *cache bug* in GNOME en KDE.
 
-1. Install and use [StartupWMClassFixer](https://github.com/bilelmoussaoui/StartupWMClassFixer) to fix the missed option `StartupWMClass`;
-2. Install and use [Stacer](https://github.com/oguzhaninan/Stacer) to clean caches;
-3. Log out and log in.
+1. Instaleer en gebruik [StartupWMClassFixer](https://github.com/bilelmoussaoui/StartupWMClassFixer) om de gemiste option `StartupWMClass` te corrigeren;
+2. Instaleer en gebruik [Stacer](https://github.com/oguzhaninan/Stacer) om *caches* te reinigen;
+3. Log op de sessie uit en log in op de sessie.
