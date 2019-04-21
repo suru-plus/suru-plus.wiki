@@ -8,7 +8,7 @@ chmod a+x *.AppImage
 ```
 
 3. Reinicialize;
-4. Crie os ficheiros `.desktop` manualmente no directório `~/.local/share/applications`. Não se esqueça de aderir a opção `StartupWNClass` ou o ícone será não reconhecido e feio. O ficheiro `.desktop`, por exemplo, `ColourPicker.desktop`, deveria parecer-lhe assim:
+4. Crie os ficheiros `.desktop` manualmente no directório `~/.local/share/applications`. Não se esqueça de aderir a opção `StartupWMClass` ou o ícone será não reconhecido e feio. O ficheiro `.desktop`, por exemplo, `ColourPicker.desktop`, deveria parecer-lhe assim:
 
 ```
 [Desktop Entry]
@@ -40,7 +40,7 @@ E execute o `update-desktop-database` no terminal para actualizar a lista de apl
 
 **Dicas**
 
-1. Para descobrir o nome do `StartupWNClass`, por exemplo,
+1. Para descobrir o nome do `StartupWMClass`, por exemplo,
   * Veja em negrito: <b><code>ColorPicker</b>.AppImage</code>;
   * Se não funcionar, você precisa extrair o AppImage para descobrir o nome do shell `bin`;
   * Se ainda não funcionar, cheque o nome do título no panel quando você abrir a aplicação do AppImage.

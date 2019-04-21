@@ -1,14 +1,14 @@
-With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`.
+Als AppImageLauncher is geïnstalleerd en u klikt op een AppImage, wordt deze automatisch geïntegreerd in `~/Applications` en worden `.desktop` bestanden automatisch gemaakt in `~/local/share/applications`. Maar als u een van het door AppImage-app `.desktop` bestand wijzigt om het pictogrampad te corrigeren, wordt het `.desktop` bestand automatisch door het AppImageLauncher teruggekeerd op het origineel en wordt het pictogrampad opnieuw hard gecodeerd. Het verwijdert ook de optie `StartupWMClass`. We raden u aan om `AppImageLauncher` te verwijderen.
 
-1. Remove `appimagelauncher` via terminal;
-2. Create `~/Applications/AppImages/`, move all AppImages to this folder. Make all AppImages executable and trusted:
+1. Verwijd `appimagelauncher` in de terminal;
+2. Maak `~/Applications/AppImages/`, verplaats alle AppImages naar deze map. Maak alle uitvoerbare en vertrouwde AppImages:
 
 ```bash
 chmod a+x *.AppImage
 ```
 
-3. Reboot;
-4. Create the desktop files manually in the directory `~/.local/share/applications`. Do not forget of adding the option `StartupWNClass` or the icon will be unrecognised or ugly. The desktop file, for example, `ColourPicker.desktop`, should be like:
+3. Herstart;
+4. Maak de `.desktop` bestanden handmatig in de map `~/.local/share/applications`. Vergeet niet om de optie `StartupWMClass` toe te voegen of het pictogram zal niet-erkend of lelijk zijn. Het `.desktop` bestand, bijvoorbeeld `ColourPicker.desktop`, zou moeten zijn:
 
 ```
 [Desktop Entry]
@@ -36,13 +36,15 @@ X-GNOME-FullName[en_GB] = Minimal Colour Picker
 X-DBUS-ServiceName = ColorPicker
 ```
 
-And run `update-desktop-database`.
+En voer `update-desktop-database` uit.
 
 **Tips**
 
-1. To know which `StartupWNClass` name, for example,
-  * See in bold: <b><code>ColorPicker</b>.AppImage</code>;
-  * If it does not work, you need to extract the AppImage to figure the `bin` shell name;
-  * If it does not work yet, check the title name in the panel when you open the AppImage app.
-2. If you are foreigner and want comment and name in your native language, you can add, for example, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` and `X-GNOME-FullName[en_GB]`. If to Spanish, it would be `[es]`, and to Spanish from Mexico, `[es_MX]`.
-3. The AppImage names should remain original, but if you want to rename, you are free, but for the `StartupWNClass` name, you need to put the original name of that AppImage as see in the item 1 above.
+1. Om te weten welke naam van de optie `StartupWMClass`, bijvoorbeeld,
+  * Zie in vet: <b><code>ColorPicker</b>.AppImage</code>;
+  * Als het niet werkt, moet u de AppImage uitpakken om de `bin` shell-naam te weten;
+  * Als het nog niet werkt, controleer dan de titelnaam in het paneel wanneer u de AppImage-app opent.
+2. Als u buitenlander bent en commentaar en een naam in uw moedertaal wilt, kunt u bijvoorbeeld `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` and `X-GNOME-FullName [en_GB]` toevoegen. Als voor het Spaans is, zou het `[es]` zijn, en voor het Spaans uit Mexico, `[es_MX]`.
+   1. Nederlands uit Nederland: `[nl_NL];
+   2. Nederlands uit België: `[nl_BE];
+3. De AppImage-namen moeten origineel blijven, maar als u de naam wilt wijzigen, bent u crij, maar voor de naam van de optie `StartupWMClass`, moet u de originele naam van die AppImage plaatsen, zoals in item 1 hierboven.

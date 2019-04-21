@@ -1,7 +1,7 @@
-## Design Guidelines
+## Ontwerprichtlijnen
 
-The instructions and design guidelines were moved to the site page [Suru++ Site – Design Guidelines](https://suru-plus.github.io/suru-plus-site/guidelines.html).
+De instructies en ontwerprichtlijnen zijn verplaatst naar de sitepagina [Suru++ Site — Design Guidelines](https://suru-plus.github.io/suru-plus-site/guidelines.html).
 
 ## Toolkit
 
-You can find the files and palettes in the [`templates` folder at Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates).
+U kunt de bestanden en kleurenpaletten vinden in de map [`templates` op het project Suru++ 25](https://github.com/suru-plus/suru-plus/tree/master/templates).

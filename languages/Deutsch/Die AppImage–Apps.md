@@ -45,4 +45,4 @@ Und führe den Befehl `update-desktop-database` aus auf dem Terminal.
   * Wenn es nicht funktioniert, musst du AppImage entpacken, um den Namen der Shell `bin` zu ermitteln.
   * Wenn es noch nicht funktioniert, kontrolliere den Titelnamen in der Taskleiste, wenn du die AppImage-App öffnest.
 2. Wenn du Ausländer bist und kommentieren und benennen in deiner Muttersprache möchtest, kannst du, zum Beispiel, `Comment[de_DE]`, `GenericName[de_DE]`, `Keywords[de_DE]`, `Name[de_DE]` und `X-GNOME-FullName[de_DE]` hinzufügen. Wenn für Spanisch, würd es `[es]` sein, und für Spanisch von Mexiko, würd es `[es_MX]` sein.
-3. Die AppImage-Namen sollten original bleiben, aber wenn du umbenennen möchtest, bist du frei, aber für den Namen der Option `StartupWNClass`, musst du den originalen Namen dieses AppImage behalten wie in Element 1 oben.
+3. Die AppImage-Namen sollten original bleiben, aber wenn du umbenennen möchtest, bist du frei, aber für den Namen der Option `StartupWMClass`, musst du den originalen Namen dieses AppImage behalten wie in Element 1 oben.

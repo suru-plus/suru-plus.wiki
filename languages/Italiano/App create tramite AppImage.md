@@ -9,7 +9,7 @@ chmod a+x *.AppImage
 ```
 
 3. Riavvia;
-4. Crea i file di configurazione di *desktop* manualmente nella cartella `~/.local/share/applications`. Non dimenticare di aggiungere l'opzione `StartupWNClass` o l'icona sarà sconosciuta o brutta. Il file di configurazione di *desktop*, per esempio, `ColourPicker.desktop`, dovrebbe essere come:
+4. Crea i file di configurazione di *desktop* manualmente nella cartella `~/.local/share/applications`. Non dimenticare di aggiungere l'opzione `StartupWMClass` o l'icona sarà sconosciuta o brutta. Il file di configurazione di *desktop*, per esempio, `ColourPicker.desktop`, dovrebbe essere come:
 
 ```
 [Desktop Entry]
@@ -41,9 +41,9 @@ Ed esegui il commando `update-desktop-database` nel terminale.
 
 **Suggerimenti**
 
-1. Per sapere quale il nome dell'opzione `StartupWNClass`, per esempio, 
+1. Per sapere quale il nome dell'opzione `StartupWMClass`, per esempio, 
   * Vedi in grassetto: <b><code>ColorPicker</b>.AppImage</code>;
   * Se non funziona, hai bisogno di estrarre l'AppImage per scoprire il nome della shell `bin`;
   * Se non funziona ancora, controlla e scopri il nome del titolo nel pannello quando apri l'applicazione AppImage.
 2. Se sei italofono nativo o non-nativo e vuoi commentario e nome in tua lingua, puoi aggiungere, per esempio, `Comment[en_GB]`, `GenericName[en_GB]`, `Keywords[en_GB]`, `Name[en_GB]` e `X-GNOME-FullName[en_GB]`. Se per in italiano, sarebbe `[it]`, e per in italiano svizzero, `[it_CH]`. 
-3. Il nome degli AppImage dovrebbe rimanere originale, ma se vuoi rinominare, sei libero, ma per il nome dell'opzione `StartupWNClass`, hai bisogno di mantenere il nome original di quell'AppImage, come vedi nell'elemento 1 sopra.
+3. Il nome degli AppImage dovrebbe rimanere originale, ma se vuoi rinominare, sei libero, ma per il nome dell'opzione `StartupWMClass`, hai bisogno di mantenere il nome original di quell'AppImage, come vedi nell'elemento 1 sopra.
